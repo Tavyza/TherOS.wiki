@@ -1,4 +1,4 @@
-TherOS wiki rules
+## TherOS wiki rules
 
 1. All programs must be compatible with TherOS
 2. No racism
