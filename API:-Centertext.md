@@ -3,4 +3,4 @@ The CenterText library (stored at /lib/centertext.lua) is a library for creating
 centertext(y, string)
 -> Draws text in the middle of the screen.
 
-This library was added in 0.2.2
+This library was added in version 0.2.2.
